@@ -30,7 +30,7 @@ import {
 import { LiquidGlassNavbar } from "@/components/navbar/liquid-glass-navbar"
 import { ScrollToTop } from "@/components/ui/scroll-to-top"
 import { FooterSection } from "@/components/sections/footer-section"
-import { useSiteData, ExperienceItem } from "@/lib/use-site-data"
+import { useSiteData, ExperienceItem, getEmailComposeUrl } from "@/lib/use-site-data"
 
 // Tools list requested by user
 const tools = [
@@ -697,7 +697,9 @@ export function ProfileDetailSection() {
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 sm:gap-10 text-neutral-800 text-xs sm:text-sm font-medium">
               {/* Email Item */}
               <a
-                href={`mailto:${settings?.email || "riyoandika.febriyan@gmail.com"}`}
+                href={getEmailComposeUrl(settings?.email)}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-2 text-neutral-800 hover:text-[#0055bf] transition-colors group font-medium"
               >
                 <Mail size={18} className="text-[#0055bf] flex-shrink-0 group-hover:scale-110 transition-transform" />

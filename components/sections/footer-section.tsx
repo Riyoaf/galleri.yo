@@ -4,7 +4,7 @@ import { useState, useEffect, useRef } from "react"
 import { motion, useScroll, useTransform, useSpring } from "framer-motion"
 import { Instagram, Linkedin, Github, Globe } from "lucide-react"
 import { usePageTransition } from "@/components/page-transition"
-import { useSiteData } from "@/lib/use-site-data"
+import { useSiteData, getEmailComposeUrl } from "@/lib/use-site-data"
 
 export function FooterSection() {
   const { navigate } = usePageTransition()
@@ -243,7 +243,9 @@ export function FooterSection() {
                 {/* Email */}
                 <li>
                   <a
-                    href={`mailto:${settings?.email || "febrianrio886@gmail.com"}`}
+                    href={getEmailComposeUrl(settings?.email)}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-white/75 hover:text-white transition-colors"
                   >
                     {settings?.email || "febrianrio886@gmail.com"}

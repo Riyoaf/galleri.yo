@@ -17,7 +17,7 @@ import {
 import { LiquidGlassNavbar } from "@/components/navbar/liquid-glass-navbar"
 import { ScrollToTop } from "@/components/ui/scroll-to-top"
 import { FooterSection } from "@/components/sections/footer-section"
-import { useSiteData, SiteData } from "@/lib/use-site-data"
+import { useSiteData, SiteData, getEmailComposeUrl } from "@/lib/use-site-data"
 import { usePageTransition } from "@/components/page-transition"
 import { AnimatedTitle, ShowUpText } from "@/components/animations/AnimatedTitle"
 import { DesignDisciplineShowcase } from "@/components/portfolio/design-discipline-showcase"
@@ -285,7 +285,9 @@ export function PortfolioSplitSection({
 
                   {/* Hubungi Kami */}
                   <a
-                    href={`mailto:${settings?.email || "febrianrio886@gmail.com"}`}
+                    href={getEmailComposeUrl(settings?.email)}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="bg-neutral-900 text-white rounded-2xl px-3.5 py-3 flex items-center justify-between text-xs font-medium hover:bg-neutral-800 shadow-sm transition-all"
                   >
                     <span className="font-medium">Hubungi Kami</span>
@@ -561,7 +563,9 @@ export function PortfolioSplitSection({
 
                     {/* Contact Me Button */}
                     <a
-                      href={`mailto:${settings?.email || "febrianrio886@gmail.com"}`}
+                      href={getEmailComposeUrl(settings?.email)}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="bg-neutral-900 text-white rounded-2xl px-4 py-3 flex items-center justify-between text-xs font-medium hover:bg-neutral-800 shadow-md transition-all"
                     >
                       <span className="font-medium">Hubungi Kami</span>

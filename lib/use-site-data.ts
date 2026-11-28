@@ -62,6 +62,16 @@ export interface SiteData {
 
 const DEFAULT_DATA: SiteData = fallbackSiteData as unknown as SiteData
 
+export function getEmailComposeUrl(
+  rawEmail?: string,
+  subject = "Kolaborasi / Pertanyaan - galleri.yo"
+): string {
+  const cleanEmail = (rawEmail || "febrianrio886@gmail.com")
+    .replace(/^mailto:/i, "")
+    .trim()
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(cleanEmail)}&su=${encodeURIComponent(subject)}`
+}
+
 const STORAGE_KEY = "galleriyo_site_data_v2"
 
 export function useSiteData(initialData?: SiteData | null) {

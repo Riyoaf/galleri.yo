@@ -16,7 +16,7 @@ import {
   RotateCcw,
   CheckCircle2,
 } from "lucide-react"
-import { SiteData, SiteSettings } from "@/lib/use-site-data"
+import { SiteData, SiteSettings, getEmailComposeUrl } from "@/lib/use-site-data"
 
 interface LinksManagerProps {
   data: SiteData
@@ -371,7 +371,9 @@ export function LinksManager({ data, onUpdateSettings }: LinksManagerProps) {
                 </label>
                 {email && (
                   <a
-                    href={`mailto:${email}`}
+                    href={getEmailComposeUrl(email)}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-[11px] font-semibold text-blue-600 hover:text-blue-700 hover:underline"
                   >
                     Uji Buka Mail
