@@ -1,4 +1,4 @@
-import { fetchSiteDataFromNeon, getLocalSiteData, getNeonSql } from "@/lib/db"
+import { getInitialSiteData } from "@/lib/db"
 import { LenisProvider } from "@/components/lenis-provider"
 import { PortfolioSplitSection } from "@/components/sections/portfolio-split-section"
 import { PageTransition } from "@/components/page-transition"
@@ -12,17 +12,7 @@ export const metadata = {
 }
 
 export default async function PortfolioPage() {
-  // Fast, reliable local mirror for immediate zero-latency SSR
-  let initialData = await getLocalSiteData()
-
-  // Fallback to Neon PostgreSQL only if local mirror is empty
-  if (!initialData && getNeonSql()) {
-    try {
-      initialData = await fetchSiteDataFromNeon()
-    } catch {
-      // Graceful fallback
-    }
-  }
+  const initialData = await getInitialSiteData()
 
   return (
     <LenisProvider>

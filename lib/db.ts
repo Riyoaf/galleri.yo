@@ -154,6 +154,17 @@ export async function initDbTables(sql: NeonQueryFunction<false, false>) {
         display_order INT DEFAULT 0
       );
     `
+
+    // 6. Uploaded Media Table (for persistent Vercel serverless image uploads)
+    await sql`
+      CREATE TABLE IF NOT EXISTS uploaded_media (
+        id VARCHAR(180) PRIMARY KEY,
+        mime_type VARCHAR(100) NOT NULL,
+        data_base64 TEXT NOT NULL,
+        size INT DEFAULT 0,
+        created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+      );
+    `
     tablesInitialized = true
   } catch (err: any) {
     console.warn("Neon initDbTables non-blocking warning:", err?.message || err)
@@ -366,6 +377,67 @@ export async function saveSiteDataToNeon(data: SiteData): Promise<boolean> {
   } catch (err) {
     console.error("Neon DB save error:", err)
     return false
+  }
+}
+
+/**
+ * Fetch live site data preferring Neon PostgreSQL (for Vercel serverless),
+ * falling back to local JSON mirror when Neon is unavailable.
+ */
+export async function getInitialSiteData(): Promise<SiteData | null> {
+  if (getNeonSql()) {
+    try {
+      const neonData = await fetchSiteDataFromNeon()
+      if (neonData) return neonData
+    } catch {
+      // Graceful fallback to local mirror
+    }
+  }
+  return getLocalSiteData()
+}
+
+export async function saveMediaToNeon(
+  id: string,
+  mimeType: string,
+  base64Data: string,
+  size: number
+): Promise<boolean> {
+  const sql = getNeonSql()
+  if (!sql) return false
+  try {
+    await sql`
+      CREATE TABLE IF NOT EXISTS uploaded_media (
+        id VARCHAR(180) PRIMARY KEY,
+        mime_type VARCHAR(100) NOT NULL,
+        data_base64 TEXT NOT NULL,
+        size INT DEFAULT 0,
+        created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+      );
+    `
+    await sql`
+      INSERT INTO uploaded_media (id, mime_type, data_base64, size)
+      VALUES (${id}, ${mimeType}, ${base64Data}, ${size})
+      ON CONFLICT (id) DO UPDATE SET mime_type = EXCLUDED.mime_type, data_base64 = EXCLUDED.data_base64, size = EXCLUDED.size;
+    `
+    return true
+  } catch (err) {
+    console.error("Neon media save error:", err)
+    return false
+  }
+}
+
+export async function getMediaFromNeon(
+  id: string
+): Promise<{ mimeType: string; dataBase64: string } | null> {
+  const sql = getNeonSql()
+  if (!sql) return null
+  try {
+    const rows = await sql`SELECT mime_type, data_base64 FROM uploaded_media WHERE id = ${id} LIMIT 1`
+    const row = rows[0] as { mime_type: string; data_base64: string } | undefined
+    if (!row) return null
+    return { mimeType: row.mime_type, dataBase64: row.data_base64 }
+  } catch {
+    return null
   }
 }
 

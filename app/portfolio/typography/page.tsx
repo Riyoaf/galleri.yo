@@ -1,4 +1,4 @@
-import { fetchSiteDataFromNeon, getLocalSiteData, getNeonSql } from "@/lib/db"
+import { getInitialSiteData } from "@/lib/db"
 import { LenisProvider } from "@/components/lenis-provider"
 import { PortfolioSplitSection } from "@/components/sections/portfolio-split-section"
 import { PageTransition } from "@/components/page-transition"
@@ -12,15 +12,7 @@ export const metadata = {
 }
 
 export default async function PortfolioTypographyPage() {
-  let initialData = await getLocalSiteData()
-
-  if (!initialData && getNeonSql()) {
-    try {
-      initialData = await fetchSiteDataFromNeon()
-    } catch {
-      // Graceful fallback
-    }
-  }
+  const initialData = await getInitialSiteData()
 
   return (
     <LenisProvider>
