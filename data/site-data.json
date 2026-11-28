@@ -1,0 +1,555 @@
+{
+  "settings": {
+    "bio": "Halo! Saya adalah seorang visual creator dan teknologi antusias yang menggabungkan presisi rekayasa digital dengan kepekaan estetika visual. Melalui perpaduan desain interaksi (UI/UX), fotografi, dan pengembangan web modern, saya berdedikasi menciptakan karya yang fungsional, memikat, dan memiliki makna mendalam bagi penggunanya.",
+    "email": "febrianrio886@gmail.com",
+    "phone": "+62 857 4944 4382",
+    "github": "https://github.com/Riyoaf",
+    "tagline": "Visual Creator & UI/UX Designer",
+    "website": "https://galleriyo.com",
+    "linkedin": "https://www.linkedin.com/in/riyo-andika-febriyan/",
+    "location": "Denpasar, Bali • Indonesia",
+    "whatsapp": "85749444382",
+    "education": "Universitas Udayana • TI",
+    "instagram": "https://instagram.com/galleri.yo",
+    "creatorName": "Riyo Andika Febriyan",
+    "whatsappMessage": "Halo galleri.yo, saya tertarik untuk booking sesi foto",
+    "openToCollaboration": true
+  },
+  "categories": [
+    "Fotografi"
+  ],
+  "heroSlides": [
+    {
+      "id": "slide-1793986238926",
+      "label": "Detail Object",
+      "location": "Udayana, FPAR",
+      "src": "/uploads/shot_1793986238915_iqbal_yd-20.jpg"
+    },
+    {
+      "id": "slide-1793986337769",
+      "label": "Moment",
+      "location": "Udayana, Sudirman",
+      "src": "/uploads/shot_1793986337763_edit_kris_1.jpg"
+    },
+    {
+      "id": "slide-1793986459868",
+      "label": "Graduation",
+      "location": "Puspem Badung",
+      "src": "/uploads/shot_1793986459853_edit_ps.jpg"
+    },
+    {
+      "id": "slide-1793986558779",
+      "label": "Deatil Object",
+      "location": "Ruang Terbuka Hijau, Puspem",
+      "src": "/uploads/shot_1793986558772_carissa_post-11.jpg"
+    },
+    {
+      "id": "slide-1793986632361",
+      "label": "Family Moment",
+      "location": "Puspem Badung",
+      "src": "/uploads/shot_1793986632353_DITA_clear7.jpg"
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Graduation Editorial",
+      "subtitle": "Eksplorasi desain tipografi editorial untuk konten wisuda dengan pendekatan visual modern dan ekspresif. Memadukan hierarki teks, komposisi layout, permainan ukuran huruf, serta elemen grafis untuk menciptakan visual yang kuat, elegan, dan mampu menyampaikan pesan apresiasi terhadap pencapaian akademik.",
+      "description": "Eksplorasi desain tipografi editorial untuk konten wisuda dengan pendekatan visual modern dan ekspresif. Memadukan hierarki teks, komposisi layout, permainan ukuran huruf, serta elemen grafis untuk menciptakan visual yang kuat, elegan, dan mampu menyampaikan pesan apresiasi terhadap pencapaian akademik.",
+      "tags": [
+        "Editorial Design",
+        "Typography",
+        "Graduation Design",
+        "Canva",
+        "Layout Composition",
+        "Visual Hierarchy"
+      ],
+      "images": [
+        "/uploads/shot_1795849287934_1.png",
+        "/uploads/shot_1795849288288_2.png",
+        "/uploads/shot_1795849288453_3.png",
+        "/uploads/shot_1795849288513_4.jpg",
+        "/uploads/shot_1795849288544_5.jpg",
+        "/uploads/shot_1795849288748_6.png",
+        "/uploads/shot_1795849288905_7.png",
+        "/uploads/shot_1795849288982_8.jpg",
+        "/uploads/shot_1795849289081_9.png",
+        "/uploads/shot_1795849289358_10.png",
+        "/uploads/shot_1795849289523_11.png"
+      ],
+      "category": "Typhograpi & Carousel",
+      "src": "/uploads/shot_1795849287934_1.png",
+      "createdAt": "2026-11-28",
+      "id": "work-1795849289558"
+    },
+    {
+      "id": "work-1795848700105",
+      "title": "Typography & Visual Expression",
+      "subtitle": "Pengembangan visual typography untuk konten perayaan wisuda melalui eksplorasi karakter huruf, kontras ukuran, ritme komposisi, serta perpaduan elemen grafis. Menghadirkan pendekatan desain yang dinamis dan berkarakter untuk membangun pesan visual yang emosional, menarik perhatian, serta relevan dengan momen kelulusan.",
+      "category": "Typhograpi & Carousel",
+      "src": "/uploads/shot_1795848699222_49.png",
+      "description": "Pengembangan visual typography untuk konten perayaan wisuda melalui eksplorasi karakter huruf, kontras ukuran, ritme komposisi, serta perpaduan elemen grafis. Menghadirkan pendekatan desain yang dinamis dan berkarakter untuk membangun pesan visual yang emosional, menarik perhatian, serta relevan dengan momen kelulusan.",
+      "tags": [
+        "Typography Design",
+        "Visual Communication",
+        "Graphic Design",
+        "Canva",
+        "Creative Layout",
+        "Art Direction"
+      ],
+      "images": [
+        "/uploads/shot_1795848699222_49.png",
+        "/uploads/shot_1795848699506_50.png",
+        "/uploads/shot_1795848699573_51.png",
+        "/uploads/shot_1795848699689_52.png",
+        "/uploads/shot_1795848699820_53.png",
+        "/uploads/shot_1795848699929_54.png",
+        "/uploads/shot_1795848700087_55.png"
+      ],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-28"
+    },
+    {
+      "id": "work-1795848200330",
+      "title": "Graduation Celebration & Visual Storytelling",
+      "subtitle": "Perancangan desain carousel wisuda yang mengangkat perjalanan, pencapaian, dan semangat menuju masa depan melalui storytelling visual. Memadukan tipografi yang ekspresif, komposisi editorial, pemilihan warna, serta elemen ilustratif untuk menghasilkan rangkaian konten yang harmonis, komunikatif, dan memiliki daya tarik visual pada media sosial.",
+      "category": "Typhograpi & Carousel",
+      "src": "/uploads/shot_1795848199903_40.png",
+      "description": "Perancangan desain carousel wisuda yang mengangkat perjalanan, pencapaian, dan semangat menuju masa depan melalui storytelling visual. Memadukan tipografi yang ekspresif, komposisi editorial, pemilihan warna, serta elemen ilustratif untuk menghasilkan rangkaian konten yang harmonis, komunikatif, dan memiliki daya tarik visual pada media sosial.",
+      "tags": [
+        "Carousel Design",
+        "Visual Storytelling",
+        "Social Media Design",
+        "Canva",
+        "Typography",
+        "Content Design"
+      ],
+      "images": [
+        "/uploads/shot_1795848199903_40.png",
+        "/uploads/shot_1795848200001_41.png",
+        "/uploads/shot_1795848200150_42.png",
+        "/uploads/shot_1795848200223_43.jpg",
+        "/uploads/shot_1795848200272_44.jpg",
+        "/uploads/shot_1795848200320_45.jpg",
+        "/uploads/shot_1795848445947_46.png",
+        "/uploads/shot_1795848446117_47.png",
+        "/uploads/shot_1795848446227_48.png"
+      ],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-28"
+    },
+    {
+      "id": "work-1795787747584",
+      "title": "Wedding Invitation",
+      "subtitle": "Website undangan pernikahan digital dengan desain elegan dan pengalaman interaktif yang menghadirkan informasi pasangan, jadwal acara, galeri foto, lokasi pernikahan, konfirmasi kehadiran, serta buku ucapan dalam satu platform.",
+      "category": "Developer",
+      "src": "/uploads/shot_1795807721007_wedding.jpg",
+      "description": "Website undangan pernikahan digital dengan desain elegan dan pengalaman interaktif yang menghadirkan informasi pasangan, jadwal acara, galeri foto, lokasi pernikahan, konfirmasi kehadiran, serta buku ucapan dalam satu platform.",
+      "tags": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "GSAP",
+        "Google Maps"
+      ],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "https://github.com/Riyoaf/weeding_invittation",
+      "createdAt": "2026-11-27"
+    },
+    {
+      "id": "work-1795787332886",
+      "title": "WeedGuard Smart Farming App",
+      "subtitle": "Aplikasi Android untuk mendeteksi dan membedakan tanaman cabai dengan gulma melalui teknologi segmentasi citra berbasis Deep Learning. Mengintegrasikan model U-Net dan MobileNetV2 ke dalam TensorFlow Lite agar deteksi dapat dijalankan secara langsung dan offline melalui perangkat mobile.",
+      "category": "Developer",
+      "src": "/uploads/shot_1795792423966_weedguard.jpg",
+      "description": "Aplikasi Android untuk mendeteksi dan membedakan tanaman cabai dengan gulma melalui teknologi segmentasi citra berbasis Deep Learning. Mengintegrasikan model U-Net dan MobileNetV2 ke dalam TensorFlow Lite agar deteksi dapat dijalankan secara langsung dan offline melalui perangkat mobile.",
+      "tags": [
+        "Kotlin",
+        "Android Studio",
+        "TensorFlow Lite",
+        "MobileNetV2",
+        "U-Net",
+        "CameraX"
+      ],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "https://github.com/Riyoaf/gulma_detector",
+      "createdAt": "2026-11-27"
+    },
+    {
+      "id": "work-1795720565121",
+      "title": "Website Design Infinity Go Travel",
+      "subtitle": "Merancang website profesional untuk Infinity Go Travel sebagai media promosi dan layanan wisata Bali, dengan mengutamakan visual destinasi yang menarik, informasi paket perjalanan yang terstruktur, serta pengalaman pengguna yang praktis dan responsif.",
+      "category": "Design",
+      "src": "/uploads/shot_1795720565088_thumb_travel.jpg",
+      "description": "Merancang website profesional untuk Infinity Go Travel sebagai media promosi dan layanan wisata Bali, dengan mengutamakan visual destinasi yang menarik, informasi paket perjalanan yang terstruktur, serta pengalaman pengguna yang praktis dan responsif.",
+      "tags": [
+        "Website Development",
+        "Next.js",
+        "Tailwind CSS",
+        "Figma",
+        "Travel & Tourism",
+        "Destination Showcase",
+        "Business Website"
+      ],
+      "images": [],
+      "figmaUrl": "https://www.figma.com/design/zod0rdmXAdRMqsm6XHMqdC/Untitled?node-id=0-1&t=bJ6dXvnY4LQDQEXS-1",
+      "githubUrl": "",
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": "work-1795719862232",
+      "title": "Design Meyadnya Marketplace App",
+      "subtitle": "Merancang aplikasi marketplace untuk mempermudah masyarakat dalam mencari dan membeli berbagai kebutuhan sarana upacara adat Bali dan Hindu melalui katalog produk digital, navigasi intuitif, serta pengalaman berbelanja yang praktis dan terstruktur.",
+      "category": "Design",
+      "src": "/uploads/shot_1795719862201_thumbn_meyadnya.jpg",
+      "description": "Merancang aplikasi marketplace untuk mempermudah masyarakat dalam mencari dan membeli berbagai kebutuhan sarana upacara adat Bali dan Hindu melalui katalog produk digital, navigasi intuitif, serta pengalaman berbelanja yang praktis dan terstruktur.",
+      "tags": [
+        "Mobile Application",
+        "UI/UX Design",
+        "Marketplace",
+        "Product Catalog",
+        "Balinese Culture"
+      ],
+      "images": [],
+      "figmaUrl": "https://www.figma.com/design/jWJqggQWNW1elyvXXcIrkt/Untitled?node-id=0-1&t=6Z3hqyvgGOUREmAn-1",
+      "githubUrl": "",
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": "work-1795718366695",
+      "title": "UI/UX Sistem Bank Sampah",
+      "subtitle": "Merancang aplikasi Smart Kampung untuk mendukung digitalisasi pengelolaan bank sampah melalui fitur pencatatan transaksi, pemantauan saldo tabungan sampah, dan pengelolaan data secara praktis dengan antarmuka yang intuitif dan mudah digunakan.",
+      "category": "Design",
+      "src": "/uploads/shot_1795718366656_thumb_bank_sampah.jpg",
+      "description": "Merancang aplikasi Smart Kampung untuk mendukung digitalisasi pengelolaan bank sampah melalui fitur pencatatan transaksi, pemantauan saldo tabungan sampah, dan pengelolaan data secara praktis dengan antarmuka yang intuitif dan mudah digunakan.",
+      "tags": [
+        "Mobile Application",
+        "UI/UX Design",
+        "Smart Village",
+        "Waste Bank",
+        "Environmental Technology"
+      ],
+      "images": [],
+      "figmaUrl": "https://www.figma.com/design/JZvqJsvdrXPGF7XfjLLpeh/Untitled?node-id=45-424&t=pWxzLIVTz6nfRxFw-1",
+      "githubUrl": "",
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": "work-1795717362903",
+      "title": "Design Sistem Deteksi BananaRipe",
+      "subtitle": "Merancang aplikasi Smart Farming berbasis teknologi Machine Learning untuk mendeteksi tingkat kematangan buah pisang melalui identifikasi warna kulit buah, dengan antarmuka intuitif dan penyajian informasi hasil deteksi yang mudah dipahami.",
+      "category": "Design",
+      "src": "/uploads/shot_1795717362876_BananaRipe___Portfolio_cover.png",
+      "description": "Merancang aplikasi Smart Farming berbasis teknologi Machine Learning untuk mendeteksi tingkat kematangan buah pisang melalui identifikasi warna kulit buah, dengan antarmuka intuitif dan penyajian informasi hasil deteksi yang mudah dipahami.",
+      "tags": [
+        "Mobile Apllication",
+        "Android Studio",
+        "Kotlin",
+        "Figma",
+        "Smart Framing",
+        "Computer Vision"
+      ],
+      "images": [],
+      "figmaUrl": "https://www.figma.com/design/Eh882LB3th7WpHQRtAgYAC/Untitled?node-id=0-1&t=pWxzLIVTz6nfRxFw-1",
+      "githubUrl": "",
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": "work-1793985807186",
+      "title": "Yudisium",
+      "subtitle": "Udayana, Fpar",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985807180_iqbal_yd-29.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985784306",
+      "title": "Yudisium",
+      "subtitle": "Udayana, FPAR",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985784300_iqbal_yd-30.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985763110",
+      "title": "Yudisium",
+      "subtitle": "Udayana, FPAR",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985763104_iqbal_yd-31.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985708447",
+      "title": "Sidang",
+      "subtitle": "Udayana, FPAR",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985708441_iqbal-6.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985669541",
+      "title": "Sidang",
+      "subtitle": "Udayana, FPAR",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985669520_iqbal-4.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985461239",
+      "title": "Sidang",
+      "subtitle": "Udayana, FEB",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985461226_rayzal-11.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985417621",
+      "title": "Sidang",
+      "subtitle": "Udayana, FEB",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985417616_rayzal-13.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985377230",
+      "title": "Sidang",
+      "subtitle": "Udayana, FEB",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985377225_rayzal-16.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985347215",
+      "title": "Sidang",
+      "subtitle": "Udayana, FEB",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985347209_rayzal_new.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985304534",
+      "title": "Sidang",
+      "subtitle": "Udayana, FEB",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985304527_rama-5.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985271147",
+      "title": "Sidang",
+      "subtitle": "Udayana, FEB",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985271137_rama.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "work-1793985153964",
+      "title": "Sidang",
+      "subtitle": "Udayana, FEB",
+      "category": "Fotografi",
+      "src": "/uploads/shot_1793985153950_rama-14.jpg",
+      "description": "",
+      "tags": [],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "",
+      "createdAt": "2026-11-06"
+    },
+    {
+      "id": "fullstack-platform",
+      "title": "DiaCare Diabetes Screening App",
+      "subtitle": "Pengembangan aplikasi Android menggunakan Kotlin yang mengintegrasikan model Machine Learning untuk menganalisis citra kuku dalam proses skrining risiko Diabetes Melitus Tipe 2. Dilengkapi fitur deteksi, riwayat pemeriksaan, edukasi kesehatan, dan chatbot interaktif dengan arsitektur aplikasi yang terstruktur serta pengalaman pengguna yang optimal.",
+      "category": "Developer",
+      "src": "/uploads/shot_1795791284031_Diacare.jpg",
+      "description": "Pengembangan aplikasi Android menggunakan Kotlin yang mengintegrasikan model Machine Learning untuk menganalisis citra kuku dalam proses skrining risiko Diabetes Melitus Tipe 2. Dilengkapi fitur deteksi, riwayat pemeriksaan, edukasi kesehatan, dan chatbot interaktif dengan arsitektur aplikasi yang terstruktur serta pengalaman pengguna yang optimal.",
+      "tags": [
+        "Kotlin",
+        "Android Studio",
+        "TensorFlow Lite",
+        "Machine Learning",
+        "HealthTech"
+      ],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "https://github.com/Riyoaf/DiaCare/tree/main",
+      "createdAt": "2026-11-10"
+    },
+    {
+      "id": "mobile-experience",
+      "title": "Body Estimation Computer Vision",
+      "subtitle": "Sistem prediksi tinggi badan dan berat badan berbasis citra manusia yang memanfaatkan Computer Vision dan pemodelan Machine Learning untuk menghasilkan estimasi ukuran tubuh secara otomatis dari informasi visual.",
+      "category": "Developer",
+      "src": "/uploads/shot_1795803781260_weight.jpg",
+      "description": "Sistem prediksi tinggi badan dan berat badan berbasis citra manusia yang memanfaatkan Computer Vision dan pemodelan Machine Learning untuk menghasilkan estimasi ukuran tubuh secara otomatis dari informasi visual.",
+      "tags": [
+        "Python",
+        "OpenCV",
+        "Computer Vision",
+        "Machine Learning",
+        "Scikit-learn",
+        "Image Processing"
+      ],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "https://github.com/Riyoaf/Vision-Computer-Height-Weight-",
+      "createdAt": "2026-11-10"
+    },
+    {
+      "id": "cloud-distributed",
+      "title": "Immunization Scheduling",
+      "subtitle": "Website layanan kesehatan untuk Puskesmas Banjarangkan II yang dirancang guna mempermudah akses informasi imunisasi, pengelolaan jadwal pelayanan, serta mendukung digitalisasi administrasi kesehatan masyarakat.",
+      "category": "Developer",
+      "src": "/uploads/shot_1795789278763_SIVAKSI___Poster_pameran_4_5.png",
+      "description": "Website layanan kesehatan untuk Puskesmas Banjarangkan II yang dirancang guna mempermudah akses informasi imunisasi, pengelolaan jadwal pelayanan, serta mendukung digitalisasi administrasi kesehatan masyarakat.",
+      "tags": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Web Application"
+      ],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "https://github.com/Riyoaf/puskesbanjarangkan2",
+      "createdAt": "2026-11-10"
+    },
+    {
+      "id": "creative-webgl",
+      "title": "Modeling Weed Detection",
+      "subtitle": "Model Deep Learning untuk segmentasi tanaman cabai dan gulma pada lahan pertanian menggunakan U-Net dengan backbone MobileNetV2, guna mendukung identifikasi gulma secara otomatis dan meningkatkan efisiensi pemantauan tanaman.",
+      "category": "Developer",
+      "src": "/uploads/shot_1795790451442_weeedguard.jpg",
+      "description": "Model Deep Learning untuk segmentasi tanaman cabai dan gulma pada lahan pertanian menggunakan U-Net dengan backbone MobileNetV2, guna mendukung identifikasi gulma secara otomatis dan meningkatkan efisiensi pemantauan tanaman.",
+      "tags": [
+        "Python",
+        "TensorFlow",
+        "MobileNetV2",
+        "U-Net",
+        "Computer Vision",
+        "Semantic Segmentation"
+      ],
+      "images": [],
+      "figmaUrl": "",
+      "githubUrl": "https://github.com/Riyoaf/segmentasi_semantik",
+      "createdAt": "2026-11-10"
+    },
+    {
+      "id": "uiux-booking",
+      "title": "Design Aplikasi DiaCare",
+      "subtitle": "Perancangan aplikasi kesehatan digital untuk skrining dini risiko Diabetes Melitus Tipe 2 melalui analisis citra kuku, dengan pendekatan desain intuitif, visual informatif, dan integrasi Machine Learning.",
+      "category": "Design",
+      "src": "/uploads/shot_1795714810335_DiaCare___Poster_thumbnail.png",
+      "description": "Perancangan aplikasi kesehatan digital untuk skrining dini risiko Diabetes Melitus Tipe 2 melalui analisis citra kuku, dengan pendekatan desain intuitif, visual informatif, dan integrasi Machine Learning.",
+      "tags": [
+        "UI/UX",
+        "Figma",
+        "Kotlin",
+        "Android",
+        "TensorFlow Lite",
+        "Machine Learning"
+      ],
+      "images": [],
+      "figmaUrl": "https://www.figma.com/design/oi0zYmlJ8HeM55lrKKu8gw/Untitled?node-id=0-1&t=TdFDdVwPULgic58A-1",
+      "githubUrl": "",
+      "createdAt": "2026-11-10"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-1795706074365",
+      "step": "01, Sep 2024- Jan 2025",
+      "role": "Mobile Development",
+      "company": "Bangkit Academy",
+      "period": "01, Sep 2024- Jan 2025",
+      "description": "Berperan sebagai Mobile Developer dalam program MBKM sekaligus menjadi ketua tim proyek akhir, dengan tanggung jawab mengoordinasikan tim dan memastikan proyek berjalan sesuai target.",
+      "image": "/uploads/shot_1795712362435_dokumentasi_bangkit.jpeg"
+    },
+    {
+      "id": "exp-1795706397134",
+      "step": "02, Juli 2025 - Sep 2025",
+      "role": "Designer",
+      "company": "Mario Sablon",
+      "period": "02, Juli 2025 - Sep 2025",
+      "description": "Merancang katalog pakaian serta materi promosi dan cetak, meliputi kartu nama, banner, dan kebutuhan branding. \nBertanggung jawab dalam pembuatan desain katalog pakaian, kartu nama, banner, dan berbagai media promosi untuk mendukung identitas serta pemasaran brand.",
+      "image": "/uploads/shot_1795706397125_Mockup_saya.jpg"
+    },
+    {
+      "id": "exp-1795706680010",
+      "step": "03, Jan 2026 - Agus 2026",
+      "role": "Designer Web, Frontend",
+      "company": "Infinity Go Travel",
+      "period": "03, Jan 2026 - Agus 2026",
+      "description": "Mengembangkan Desain antarmuka Ui/Ux untuk website pemasaran perusahaan dan dashboard admin, Bekerja sama dalam pengembangan website perusahaan sebagai frontend developer, Menghasilkan desain untuk kebutuhan perusahaan seperti pembuatan baner dan poster",
+      "image": "/uploads/shot_1795712379677_dokumentasi_Infinty.jpeg"
+    },
+    {
+      "id": "exp-1795708269152",
+      "step": "04, Jun 2026 - Okt 2026",
+      "role": "Photographer",
+      "company": "Galleri.Yo",
+      "period": "04, Jun 2026 - Okt 2026",
+      "description": "Sebagai fotografer untuk bermacam acara seperti event kampus dan wisuda dan menjadi editor di setiap foto atau footage yang dihasilkan sebelum dikirim serta Menciptakan tipografi yang menarik untuk keperluan feed atau postingan.",
+      "image": "/uploads/shot_1795708269136_hero-graduation.jpg"
+    }
+  ],
+  "_source": "neon_postgresql"
+}

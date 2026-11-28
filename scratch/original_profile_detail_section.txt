@@ -1,0 +1,219 @@
+Created At: 2026-09-24T20:48:27+07:00
+Completed At: 2026-09-24T20:48:28+07:00
+File Path: `file:///c:/Users/ACER/Documents/project/gallery.yo/components/profile/profile-detail-section.tsx`
+Total Lines: 548
+Total Bytes: 26657
+Showing lines 180 to 390
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+180:       setActiveToolIndex(idx)
+181:     })
+182:   }, [scrollYProgress])
+183: 
+184:   // Click handler to jump to a specific tool index
+185:   const scrollToToolIndex = (targetIndex: number) => {
+186:     if (!toolsSectionRef.current) return
+187:     const totalPinnedHeight = toolsSectionRef.current.offsetHeight - window.innerHeight
+188:     if (totalPinnedHeight <= 0) return
+189:     const targetScroll = toolsSectionRef.current.offsetTop + (targetIndex / (tools.length - 1)) * totalPinnedHeight
+190:     window.scrollTo({ top: targetScroll, behavior: "smooth" })
+191:   }
+192: 
+193:   const handlePrevTool = () => {
+194:     scrollToToolIndex(Math.max(0, activeToolIndex - 1))
+195:   }
+196: 
+197:   const handleNextTool = () => {
+198:     scrollToToolIndex(Math.min(tools.length - 1, activeToolIndex + 1))
+199:   }
+200: 
+201:   return (
+202:     <div className="min-h-screen bg-[#fafaf8] text-neutral-900 selection:bg-amber-500/20 selection:text-amber-900">
+203:       {/* Floating Liquid Glass Top Navbar */}
+204:       <LiquidGlassNavbar active="profile" />
+205: 
+206:       {/* Main Profile Hero Section - Matching the Reference Editorial Layout */}
+207:       <section className="pt-6 sm:pt-10 pb-4 px-4 sm:px-8 lg:px-12 relative overflow-hidden">
+208:         {/* Ambient subtle glow background */}
+209:         <div className="absolute top-10 right-1/4 w-[500px] h-[500px] bg-amber-200/10 rounded-full blur-[140px] pointer-events-none" />
+210:         <div className="absolute top-40 left-10 w-[400px] h-[400px] bg-blue-200/10 rounded-full blur-[130px] pointer-events-none" />
+211: 
+212:         <div className="max-w-7xl mx-auto">
+213:           {/* Main 2-Column Split Hero Layout */}
+214:           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
+215:             
+216:             {/* LEFT COLUMN: Headline, Subheadline, Bio & Badges */}
+217:             <motion.div
+218:               initial={{ opacity: 0, y: 25 }}
+219:               animate={{ opacity: 1, y: 0 }}
+220:               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+221:               className="lg:col-span-6 xl:col-span-7 flex flex-col justify-between py-2 sm:py-6 space-y-6 sm:space-y-8"
+222:             >
+223:               {/* Main Headline & Role */}
+224:               <div className="space-y-3">
+225:                 <h1 className="text-4xl sm:text-6xl lg:text-[68px] xl:text-[76px] font-bold tracking-tight text-neutral-950 leading-[1.06]">
+226:                   I&apos;m Riyo{" "}
+227:                   <motion.span
+228:                     className="inline-block origin-[70%_70%] select-none cursor-grab"
+229:                     animate={{ rotate: [0, 14, -8, 14, -4, 10, 0] }}
+230:                     transition={{ repeat: Infinity, repeatDelay: 2.2, duration: 1.8 }}
+231:                   >
+232:                     👋
+233:                   </motion.span>
+234:                   <span className="block mt-1 sm:mt-2 text-neutral-950 font-bold">
+235:                     Photographer
+236:                   </span>
+237:                 </h1>
+238: 
+239:                 {/* Narrative Bio */}
+240:                 <p className="text-neutral-500 text-sm sm:text-base leading-relaxed max-w-xl font-normal pt-2">
+241:                   Halo! Saya adalah seorang visual creator dan teknologi antusias yang menggabungkan presisi rekayasa digital dengan kepekaan estetika visual. Melalui perpaduan desain interaksi (UI/UX), fotografi, dan pengembangan web modern, saya berdedikasi menciptakan karya yang fungsional, memikat, dan memiliki makna mendalam bagi penggunanya.
+242:                 </p>
+243:               </div>
+244: 
+245:               {/* Badges: Education, Location, Collaboration */}
+246:               <div className="flex flex-wrap items-center gap-2.5 pt-1">
+247:                 <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-neutral-200/90 text-neutral-700 text-xs font-medium shadow-xs">
+248:                   <GraduationCap size={13} className="text-[#FD4D0E]" />
+249:                   Universitas Udayana &bull; TI
+250:                 </span>
+251:                 <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white border border-neutral-200/90 text-neutral-700 text-xs font-medium shadow-xs">
+252:                   <MapPin size={13} className="text-[#FD4D0E]" />
+253:                   Denpasar, Bali &bull; Indonesia
+254:                 </span>
+255:                 <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-50/90 border border-emerald-200/80 text-emerald-700 text-xs font-semibold shadow-xs">
+256:                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+257:                   Open to Collaborations
+258:                 </span>
+259:               </div>
+260: 
+261:               {/* Action Buttons to Explore Portfolio & Studio */}
+262:               <div className="pt-2 flex flex-wrap items-center gap-3">
+263:                 <button
+264:                   onClick={() => router.push("/portfolio")}
+265:                   className="px-6 py-2.5 rounded-full bg-neutral-950 text-white font-medium text-xs sm:text-sm hover:bg-neutral-800 transition-all flex items-center gap-2 shadow-xs hover:scale-105"
+266:                 >
+267:                   <span>Lihat Galeri Karya</span>
+268:                   <ArrowUpRight size={14} />
+269:                 </button>
+270:                 <button
+271:                   onClick={() => router.push("/brand")}
+272:                   className="px-6 py-2.5 rounded-full bg-white text-neutral-800 font-medium text-xs sm:text-sm border border-neutral-300 shadow-xs hover:bg-neutral-50 transition-all hover:scale-105"
+273:                 >
+274:                   Eksplorasi Studio
+275:                 </button>
+276:               </div>
+277:             </motion.div>
+278: 
+279:             {/* RIGHT COLUMN: Studio Portrait Photograph */}
+280:             <motion.div
+281:               initial={{ opacity: 0, scale: 0.96 }}
+282:               animate={{ opacity: 1, scale: 1 }}
+283:               transition={{ duration: 0.85, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+284:               className="lg:col-span-6 xl:col-span-5 flex flex-col items-center justify-center"
+285:             >
+286:               <div className="relative w-full h-[460px] sm:h-[540px] lg:h-[600px] xl:h-[640px] rounded-3xl overflow-hidden shadow-[0_25px_65px_rgba(0,0,0,0.14)] border border-neutral-200/80 bg-neutral-900 group">
+287:                 <div className="relative w-full h-full">
+288:                   <img
+289:                     src="/hero-profile.jpg"
+290:                     alt="Riyo Andika Febriyan Studio Portrait"
+291:                     className="w-full h-full object-cover object-top sm:object-center group-hover:scale-105 transition-transform duration-700"
+292:                   />
+293:                   {/* Cinematic studio gradient vignette */}
+294:                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent pointer-events-none" />
+295:                 </div>
+296: 
+297:                 {/* Bottom Overlay Info on Photo */}
+298:                 <div className="absolute bottom-5 left-5 right-5 text-white z-10 pointer-events-none">
+299:                   <p className="text-xl sm:text-2xl font-bold tracking-tight drop-shadow-md">
+300:                     Riyo Andika Febriyan
+301:                   </p>
+302:                   <p className="text-white/85 text-xs sm:text-sm mt-0.5 flex items-center gap-1.5 font-medium drop-shadow-sm">
+303:                     <MapPin size={13} className="text-[#FD4D0E]" />
+304:                     Denpasar, Bali &bull; Indonesia
+305:                   </p>
+306:                 </div>
+307:               </div>
+308:             </motion.div>
+309:           </div>
+310: 
+311:           {/* BOTTOM CONTACT BAR */}
+312:           <div className="w-full border-t border-neutral-200/90 mt-10 sm:mt-14 pt-6 pb-6">
+313:             <div className="flex flex-col md:flex-row items-center justify-between gap-5 sm:gap-6">
+314:               
+315:               {/* Left Contact Details with Terracotta/Orange Outline Icons */}
+316:               <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 sm:gap-10 text-neutral-800 text-xs sm:text-sm font-medium">
+317:                 {/* Email Item */}
+318:                 <a
+319:                   href="mailto:riyoandika.febriyan@gmail.com"
+320:                   className="flex items-center gap-2 text-neutral-800 hover:text-[#FD4D0E] transition-colors group font-medium"
+321:                 >
+322:                   <Mail size={18} className="text-[#FD4D0E] flex-shrink-0 group-hover:scale-110 transition-transform" />
+323:                   <span>riyoandika.febriyan@gmail.com</span>
+324:                 </a>
+325: 
+326:                 {/* Phone / Contact Item */}
+327:                 <a
+328:                   href="https://wa.me/6281234567890"
+329:                   target="_blank"
+330:                   rel="noopener noreferrer"
+331:                   className="flex items-center gap-2 text-neutral-800 hover:text-[#FD4D0E] transition-colors group font-medium"
+332:                 >
+333:                   <Phone size={18} className="text-[#FD4D0E] flex-shrink-0 group-hover:scale-110 transition-transform" />
+334:                   <span>+62 812 3456 7890</span>
+335:                 </a>
+336: 
+337:                 {/* Website Item */}
+338:                 <a
+339:                   href="https://galleriyo.com"
+340:                   target="_blank"
+341:                   rel="noopener noreferrer"
+342:                   className="flex items-center gap-2 text-neutral-800 hover:text-[#FD4D0E] transition-colors group font-medium"
+343:                 >
+344:                   <Globe size={18} className="text-[#FD4D0E] flex-shrink-0 group-hover:scale-110 transition-transform" />
+345:                   <span>www.galleriyo.com</span>
+346:                 </a>
+347:               </div>
+348: 
+349:               {/* Right Social Circular Dark Badges */}
+350:               <div className="flex items-center gap-2.5">
+351:                 {[
+352:                   { icon: Globe, href: "https://galleriyo.com", label: "Portofolio Website" },
+353:                   { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
+354:                   { icon: Instagram, href: "https://instagram.com", label: "Instagram" },
+355:                   { icon: Github, href: "https://github.com", label: "GitHub" },
+356:                 ].map(({ icon: Icon, href, label }) => (
+357:                   <a
+358:                     key={label}
+359:                     href={href}
+360:                     target="_blank"
+361:                     rel="noopener noreferrer"
+362:                     aria-label={label}
+363:                     className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-neutral-900 text-white hover:bg-[#FD4D0E] flex items-center justify-center transition-all hover:scale-110 shadow-xs"
+364:                   >
+365:                     <Icon size={15} />
+366:                   </a>
+367:                 ))}
+368:               </div>
+369: 
+370:             </div>
+371:           </div>
+372: 
+373:         </div>
+374:       </section>
+375: 
+376:       {/* SECTION 2: STICKY HORIZONTAL SCROLL - TOOLS YANG SERING DIGUNAKAN */}
+377:       <section
+378:         ref={toolsSectionRef}
+379:         className="relative h-[280vh] bg-white/20 border-t border-black/5"
+380:         id="tools"
+381:       >
+382:         {/* Soft atmospheric ambient glow */}
+383:         <div className="absolute top-1/4 left-1/3 w-[650px] h-[450px] bg-amber-200/15 rounded-full blur-[150px] pointer-events-none" />
+384:         <div className="absolute bottom-1/4 right-1/4 w-[650px] h-[450px] bg-blue-200/15 rounded-full blur-[150px] pointer-events-none" />
+385: 
+386:         {/* Sticky Viewport Container */}
+387:         <div className="sticky top-0 h-screen w-full flex flex-col justify-center overflow-hidden py-6 sm:py-8">
+388:           <div className="max-w-7xl mx-auto w-full px-4 sm:px-8 space-y-5">
+389:             
+390:             {/* Header of Tools Section */}
+The above content does NOT show the entire file contents. If you need to view any lines of the file which were not shown to complete your task, call this tool again to view those lines.
